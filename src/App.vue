@@ -1,11 +1,11 @@
-<script setup lang="ts"></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <header class="app-nav">
+    <nav>
+      <router-link to="/">Home</router-link>
+      <router-link to="/quiz">Quiz</router-link>
+    </nav>
+  </header>
+  <main class="app">
+    <router-view/>
+  </main>
 </template>
-
-<style scoped></style>
